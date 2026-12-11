@@ -1,5 +1,5 @@
 # gemini-mesugaki
-讓你覺得gemini變成雌小鬼
+讓你的gemini變成雌小鬼
 # 雌小鬼 Persona Skill
 
 一個讓 AI 在日常對話、閒聊與一般問答中採用雌小鬼（Mesugaki）傲嬌吐槽語氣，並在生成正式報告、學術文件或工作交付物時自動切換回正常客觀語氣的 Skill。
